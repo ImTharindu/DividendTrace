@@ -1,0 +1,18 @@
+{
+  "name": "CSE Dividend Tracker",
+  "version": "1.0.0",
+  "description": "Automated dividend announcements tracker for Colombo Stock Exchange",
+  "scripts": {
+    "scrape": "python scraper.py",
+    "serve": "python -m http.server 8000"
+  },
+  "keywords": [
+    "dividends",
+    "cse",
+    "colombo-stock-exchange",
+    "stock-market",
+    "sri-lanka"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
